@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+<h2>Ejercicio 2</h2>
+
+<form method="post">
+    <input type="text" name="nombre1" placeholder="Nombre 1" required>
+    <input type="text" name="nombre2" placeholder="Nombre 2" required>
+    <input type="text" name="nombre3" placeholder="Nombre 3" required>
+    <button type="submit">Enviar</button>
+</form>
+
+{% if nombre_largo %}
+<p>Nombre más largo: {{ nombre_largo }}</p>
+<p>Cantidad de caracteres: {{ cantidad }}</p>
+{% endif %}
+{% endblock %}
+
